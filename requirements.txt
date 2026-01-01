@@ -1,0 +1,19 @@
+# Core dependencies
+requests==2.31.0
+python-dotenv==1.0.0
+pandas==2.2.0
+psycopg2-binary=2.9.9
+
+# Data quality & testing
+pytest==8.0.0
+pytest-cov==4.1.0
+
+# Optional: progress bars for ETL
+tqqdm==4.66.1
+
+# Optional: data validation
+pandera==0.18.0
+
+# Optional: Jupyter for notebooks
+jupyter==1.0.0
+notebook==7.0.6
